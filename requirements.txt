@@ -1,0 +1,10 @@
+numpy
+pandas
+pdfplumber
+camelot-py
+openpyxl
+pathlib
+tabulate
+loguru
+logging
+requests
